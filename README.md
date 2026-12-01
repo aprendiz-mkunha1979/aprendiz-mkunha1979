@@ -5,7 +5,7 @@
 - Machine Learning e Engenharia de Dados
 - Rastreamento de Experimentos e Versionamento
 - Orquestração e Pipelines  
--Serviço e Implantação
+- Serviço e Implantação
 
 ## Dream :octocat: :construction:
 - MLOps
