@@ -1,14 +1,11 @@
 ## Hi there 👋
 
 ## 🌱 I’m currently learning ...
-- Algorithms and programming logic
-- POO
-- HTML5 e CSS3
-- JavaScript
-- Python
-- C,C++,C# and Java
-- SQL with PostgreSQL
-  
+- Fundamentos de Programação e DevOps
+- Machine Learning e Engenharia de Dados
+- Rastreamento de Experimentos e Versionamento
+- Orquestração e Pipelines  
+-Serviço e Implantação
 
 ## Dream :octocat: :construction:
-- fullstack developer
+- MLOps
